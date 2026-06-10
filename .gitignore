@@ -1,0 +1,35 @@
+# ═══════════════════════════════════════
+# Binaries & build artefacts
+# ═══════════════════════════════════════
+personal_finance
+modern_cpp_demo
+*.o
+*.out
+*.exe
+*.dSYM/
+
+# ═══════════════════════════════════════
+# IDE / editor
+# ═══════════════════════════════════════
+.zed/
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+*~
+
+# ═══════════════════════════════════════
+# clangd cache (nie chcemy indeksu w repo)
+# ═══════════════════════════════════════
+.clangd/
+.cache/
+
+# ═══════════════════════════════════════
+# Opcjonalnie — jeśli użyjesz CMake
+# ═══════════════════════════════════════
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json

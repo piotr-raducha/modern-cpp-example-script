@@ -1,0 +1,10 @@
+-std=c++26
+-stdlib=libstdc++
+-isystem
+/opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15
+-isystem
+/opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/aarch64-apple-darwin25
+-isystem
+/opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/backward
+-idirafter
+/opt/homebrew/Cellar/gcc/15.2.0_1/lib/gcc/current/gcc/aarch64-apple-darwin25/15/include
